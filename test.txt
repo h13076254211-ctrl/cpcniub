@@ -6,4 +6,8 @@ dsoa
 sadf
 11：35版本
 opt
+<<<<<<< HEAD
 asdf
+=======
+qqq
+>>>>>>> opt
